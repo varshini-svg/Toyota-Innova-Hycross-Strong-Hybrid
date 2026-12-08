@@ -54,7 +54,7 @@ Unit 1 numbers feed Unit 2 (sheet `0_From_Unit1`) and Unit 3 (sheet `0_From_U1_U
 
 ## 5. Digital twin (HTML)
 
-- Open `Hycross_Digital_Twin.html` in a browser, or use the hosted copy: https://claude.ai/artifact/XPv74kTC5A7hLKaCU95bm4
+- Open `Hycross_Digital_Twin.html` in a browser, or use the hosted copy: https://heroic-crumble-8a5527.netlify.app
 - It replays the real 1,180-second MIDC through the whole chain: road load, motor torque and speed against the envelope, inverter loss, battery current, SoC, pack temperature, fuel estimate.
 - Controls: scenario (MIDC, cruise, or upload your own speed CSV), grade, payload, DC-link voltage, switching frequency, regen share, auxiliary load, start SoC, ambient temperature, pack cooling.
 - With default settings it reproduces the Unit 3 result of 170.6 Wh/km. Dragging the DC-link voltage down shows why the boost converter is needed.
